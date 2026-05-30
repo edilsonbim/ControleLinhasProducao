@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+.venv/
+venv/
+env/
+
+.idea/
+.vscode/
+
+build/
+*.log
+
+listas_producao/
+
+# PyInstaller outputs can be regenerated from the source.
+dist/
+
+# Keep the generated spec files versioned.
+!ControleLinhasProducao.spec
+!ControleLinhasProducaoVisual.spec
